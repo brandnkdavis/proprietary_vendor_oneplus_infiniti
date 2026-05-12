@@ -43,7 +43,7 @@
 
 	<modules id="gesture_en" enable="true" hint="">
 		<param name="default" type="bool" hint="">
-			<value>0</value>
+			<value>1</value>
 		</param>
 	</modules>
 
