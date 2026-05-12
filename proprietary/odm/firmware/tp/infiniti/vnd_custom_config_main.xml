@@ -49,7 +49,7 @@
 
 	<modules id="gesture_cfg" enable="true" hint="">
 		<param name="default" type="u32" hint="">
-			<value>128</value>
+			<value>130</value>
 		</param>
 	</modules>
 
